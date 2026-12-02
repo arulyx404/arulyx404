@@ -1,6 +1,6 @@
 # Hi, I'm Sharur Ramaddan 👋
 
-### Fullstack Developer | UI/UX Enthusiast
+### Fullstack Developer | UI/UX Design
 
 Building digital experiences through software development, thoughtful design, and modern technology.
 
